@@ -3,7 +3,6 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import {
   Mail,
-  Globe,
   Code2,
   Sparkles,
   Download,
@@ -166,14 +165,6 @@ const ACTIVITIES = [
       },
     ],
 },
-  {
-    title: 'Portfolio Website',
-    category: 'Personal Project',
-    desc: 'Website portofolio pribadi dibangun dengan Next.js 16, React, Tailwind CSS, dan Framer Motion. Menampilkan aktivitas, sertifikasi, proyek, dan keahlian teknis dengan animasi interaktif dan desain responsif.',
-    tech: ['Next.js', 'React', 'Tailwind CSS', 'Framer Motion'],
-    github: 'https://github.com/fitriaulia-lgtm/portfolio.git',
-    web: 'https://fitriainsani.vercel.app',
-  },
 ];
 
 const PROJECTS = [
@@ -536,14 +527,20 @@ export default function PortfolioContent({ photoUrl }) {
           <p className="text-xs font-mono text-stone-500 mt-1">Informatics Graduate • Portfolio Website</p>
         </div>
         <div className="flex gap-6 text-stone-400">
-          <a href="mailto:fitri@example.com" className="hover:text-[#f2c9d2] transition-colors" title="Email">
+          <a href="mailto:91fitri91@gmail.com" className="hover:text-[#f2c9d2] transition-colors" title="Email" aria-label="Email">
             <Mail size={20} />
           </a>
-          <a href="#" className="hover:text-[#f2c9d2] transition-colors" title="GitHub / Projects">
-            <Code2 size={20} />
+          <a href="https://www.linkedin.com/in/fitri-aulia-insani-7b5061353?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" className="hover:text-[#f2c9d2] transition-colors" title="LinkedIn" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.32 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zm1.78 13.02H3.54V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z" />
+            </svg>
           </a>
-          <a href="#" className="hover:text-[#f2c9d2] transition-colors" title="Website / Profile">
-            <Globe size={20} />
+          <a href="https://www.instagram.com/fitriiauliaaaaa_?bqrl=MWt0ZHE4dms1eTl1aA==" target="_blank" rel="noopener noreferrer" className="hover:text-[#f2c9d2] transition-colors" title="Instagram" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+              <rect width="18" height="18" x="3" y="3" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+            </svg>
           </a>
         </div>
       </footer>
