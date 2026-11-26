@@ -527,7 +527,7 @@ export default function PortfolioContent({ photoUrl }) {
           <p className="text-xs font-mono text-stone-500 mt-1">Informatics Graduate • Portfolio Website</p>
         </div>
         <div className="flex gap-6 text-stone-400">
-          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=91fitri91@gmail.com" target="_blank" rel="noopener noreferrer" className="hover:text-[#f2c9d2] transition-colors" title="Email" aria-label="Kirim email ke 91fitri91@gmail.com">
+          <a href="mailto:91fitri91@gmail.com" className="hover:text-[#f2c9d2] transition-colors" title="Email" aria-label="Kirim email ke 91fitri91@gmail.com">
             <Mail size={20} />
           </a>
           <a href="https://www.linkedin.com/in/fitri-aulia-insani-7b5061353?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" className="hover:text-[#f2c9d2] transition-colors" title="LinkedIn" aria-label="LinkedIn">
